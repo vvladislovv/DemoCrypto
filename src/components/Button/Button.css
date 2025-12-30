@@ -1,0 +1,102 @@
+.btn {
+  border-radius: 16px;
+  font-weight: 600;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 16px 0 rgba(0, 0, 0, 0.2);
+  min-height: var(--touch-target-min);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.btn--primary {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  color: var(--color-text);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.btn--primary:active:not(:disabled) {
+  background: linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-primary) 100%);
+  transform: scale(0.96) translateY(2px);
+  box-shadow: 0 2px 8px 0 rgba(107, 70, 193, 0.4);
+}
+
+.btn--primary::before {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.btn--secondary {
+  background: var(--color-secondary);
+  color: var(--color-text);
+}
+
+.btn--outline {
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 2px solid var(--color-primary);
+  color: var(--color-primary);
+  box-shadow: 0 4px 16px 0 rgba(107, 70, 193, 0.2);
+}
+
+.btn--outline:active:not(:disabled) {
+  background: rgba(107, 70, 193, 0.2);
+  transform: scale(0.96);
+  box-shadow: 0 2px 8px 0 rgba(107, 70, 193, 0.3);
+}
+
+.btn--danger {
+  background: var(--color-error);
+  color: var(--color-text);
+}
+
+.btn--small {
+  padding: 10px 20px;
+  font-size: 14px;
+  border-radius: 12px;
+}
+
+.btn--medium {
+  padding: 14px 28px;
+  font-size: 16px;
+  border-radius: 16px;
+}
+
+.btn--large {
+  padding: 18px 36px;
+  font-size: 18px;
+  border-radius: 20px;
+  min-height: 56px;
+}
+
+/* Мобильная оптимизация */
+@media (max-width: 768px) {
+  .btn--small {
+    padding: 12px 24px;
+    min-height: 48px;
+  }
+  
+  .btn--medium {
+    padding: 16px 32px;
+    min-height: 52px;
+  }
+  
+  .btn--large {
+    padding: 20px 40px;
+    min-height: 60px;
+  }
+}
+
+.btn--full-width {
+  width: 100%;
+}
+

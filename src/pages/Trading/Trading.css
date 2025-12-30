@@ -1,0 +1,629 @@
+.trading {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1E1B2E 0%, #2A1B3D 50%, #1E1B2E 100%);
+  background-attachment: fixed;
+}
+
+.trading__content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.trading__selector-card {
+  padding: 20px;
+}
+
+.trading__selector-label {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.trading__crypto-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.trading__crypto-btn {
+  padding: 12px 8px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 2px solid var(--glass-border);
+  border-radius: 12px;
+  color: var(--color-text);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.trading__crypto-btn--active {
+  border-color: var(--color-primary);
+  background: rgba(107, 70, 193, 0.2);
+  box-shadow: 0 4px 16px 0 rgba(107, 70, 193, 0.2);
+}
+
+.trading__crypto-btn:active {
+  transform: scale(0.95);
+}
+
+.trading__crypto-symbol {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.trading__crypto-change {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.trading__crypto-change--positive {
+  color: var(--color-success);
+  background: rgba(16, 185, 129, 0.1);
+}
+
+.trading__crypto-change--negative {
+  color: var(--color-error);
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.trading__price-card {
+  padding: 24px;
+  background: linear-gradient(135deg, rgba(107, 70, 193, 0.2) 0%, rgba(147, 51, 234, 0.2) 100%);
+}
+
+.trading__price-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.trading__price-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.trading__price-symbol {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.trading__price-name {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+}
+
+.trading__price-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-text);
+  word-break: break-word;
+  text-align: right;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.trading__price-change {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.trading__price-change-value {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.trading__price-change-value--positive {
+  color: var(--color-success);
+}
+
+.trading__price-change-value--negative {
+  color: var(--color-error);
+}
+
+.trading__price-change-label {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+}
+
+.trading__chart-card {
+  padding: 20px;
+}
+
+.trading__chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.trading__chart-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.trading__chart-periods {
+  display: flex;
+  gap: 8px;
+}
+
+.trading__period-btn {
+  padding: 6px 12px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--glass-border);
+  border-radius: 8px;
+  color: var(--color-text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.trading__period-btn--active {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-text);
+  box-shadow: 0 2px 8px rgba(107, 70, 193, 0.3);
+  transform: scale(1.05);
+}
+
+.trading__period-btn:active {
+  transform: scale(0.95);
+}
+
+.trading__stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.trading__stat-card {
+  padding: 16px;
+  text-align: center;
+}
+
+.trading__stat-label {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  margin-bottom: 8px;
+}
+
+.trading__stat-value {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text);
+  word-break: break-word;
+  overflow-wrap: break-word;
+  max-width: 100%;
+}
+
+.trading__trade-card {
+  padding: 24px;
+}
+
+.trading__tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 4px;
+}
+
+.trading__tab {
+  flex: 1;
+  padding: 12px;
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  color: var(--color-text-secondary);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.trading__tab--active {
+  background: var(--color-primary);
+  color: var(--color-text);
+}
+
+.trading__tab:active {
+  transform: scale(0.98);
+}
+
+@keyframes tabContent {
+  from {
+    opacity: 0;
+    transform: translateX(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.trading__trade-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  animation: tabContent 0.3s ease-out;
+}
+
+.trading__form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.trading__form-label {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  font-weight: 600;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.trading__input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 2px solid var(--glass-border);
+  border-radius: 12px;
+  padding: 16px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  animation: slideInUp 0.4s ease-out;
+  overflow: hidden;
+}
+
+.trading__input-wrapper:focus-within {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 4px rgba(107, 70, 193, 0.1);
+}
+
+.trading__input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: var(--color-text);
+  font-size: 20px;
+  font-weight: 600;
+  outline: none;
+  min-width: 0;
+  width: 100%;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.trading__input::placeholder {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.trading__input-currency {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  min-width: 60px;
+  text-align: right;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.trading__form-hint {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  padding: 8px 12px;
+  background: rgba(107, 70, 193, 0.1);
+  border-radius: 8px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  max-width: 100%;
+}
+
+.trading__balance-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 8px;
+  border: 1px solid var(--glass-border);
+  gap: 12px;
+  min-width: 0;
+}
+
+.trading__balance-label {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.trading__balance-value {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text);
+  word-break: break-word;
+  text-align: right;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.trading__error {
+  color: var(--color-error);
+  font-size: 14px;
+  padding: 12px;
+  background: rgba(239, 68, 68, 0.1);
+  border-radius: 8px;
+  text-align: center;
+  animation: shake 0.5s ease-in-out;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+/* Анимации */
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  10%, 30%, 50%, 70%, 90% {
+    transform: translateX(-5px);
+  }
+  20%, 40%, 60%, 80% {
+    transform: translateX(5px);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+/* Анимации для карточек */
+.trading__price-card {
+  animation: slideInDown 0.5s ease-out;
+}
+
+.trading__chart-card {
+  animation: fadeIn 0.6s ease-out 0.1s both;
+}
+
+.trading__stats-grid {
+  animation: fadeIn 0.6s ease-out 0.2s both;
+}
+
+.trading__stat-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  animation: scaleIn 0.4s ease-out both;
+}
+
+.trading__stat-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.trading__stat-card:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.trading__stat-card:nth-child(3) {
+  animation-delay: 0.2s;
+}
+
+.trading__stat-card:nth-child(4) {
+  animation-delay: 0.25s;
+}
+
+.trading__stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(107, 70, 193, 0.3);
+}
+
+/* Анимации для вкладок */
+.trading__tabs {
+  animation: slideInUp 0.4s ease-out;
+}
+
+.trading__tab {
+  position: relative;
+  overflow: hidden;
+}
+
+.trading__tab::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(107, 70, 193, 0.2);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.trading__tab:active::before {
+  width: 300px;
+  height: 300px;
+}
+
+.trading__tab--active {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+/* Анимации для формы */
+
+.trading__form-group {
+  animation: fadeIn 0.4s ease-out both;
+}
+
+.trading__form-group:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.trading__form-group:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.trading__form-hint {
+  animation: fadeIn 0.3s ease-out;
+  transition: all 0.3s;
+}
+
+.trading__form-hint:hover {
+  background: rgba(107, 70, 193, 0.2);
+  transform: translateX(4px);
+}
+
+.trading__balance-info {
+  animation: fadeIn 0.4s ease-out;
+  transition: all 0.3s;
+}
+
+.trading__balance-info:hover {
+  background: var(--color-surface-light);
+  transform: translateY(-2px);
+}
+
+/* Анимации для кнопок периодов */
+.trading__period-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.trading__period-btn::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(107, 70, 193, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.4s, height 0.4s;
+}
+
+.trading__period-btn:active::after {
+  width: 200px;
+  height: 200px;
+}
+
+.trading__period-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(107, 70, 193, 0.2);
+}
+
+/* Анимация для карточек при загрузке */
+.trading__content > * {
+  animation: fadeIn 0.5s ease-out both;
+}
+
+.trading__content > *:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.trading__content > *:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.trading__content > *:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.trading__content > *:nth-child(4) {
+  animation-delay: 0.4s;
+}
+
+.trading__content > *:nth-child(5) {
+  animation-delay: 0.5s;
+}
+
+/* Плавные переходы для всех интерактивных элементов */
+.trading__price-card,
+.trading__chart-card,
+.trading__trade-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.trading__price-card:hover,
+.trading__chart-card:hover,
+.trading__trade-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+

@@ -1,0 +1,129 @@
+.transactions {
+  min-height: 100vh;
+  background: var(--color-background);
+}
+
+.transactions__content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.transactions__empty {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.transactions__empty-icon {
+  font-size: 64px;
+  margin-bottom: 16px;
+}
+
+.transactions__empty-text {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--color-text);
+}
+
+.transactions__empty-subtext {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+}
+
+.transactions__group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.transactions__date {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  text-transform: capitalize;
+  margin-bottom: 8px;
+  padding: 0 4px;
+}
+
+.transactions__item {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+
+.transactions__item:active {
+  transform: scale(0.97) translateY(2px);
+  background: rgba(107, 70, 193, 0.2);
+  box-shadow: 0 4px 16px 0 rgba(0, 0, 0, 0.2);
+}
+
+.transactions__item-icon {
+  font-size: 32px;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-background);
+  border-radius: 12px;
+}
+
+.transactions__item-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.transactions__item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.transactions__item-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.transactions__item-amount {
+  font-size: 16px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.transactions__item-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.transactions__item-description {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+}
+
+.transactions__item-address {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  font-family: monospace;
+}
+
+.transactions__item-time {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  margin-top: 4px;
+}
+

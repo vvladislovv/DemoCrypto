@@ -1,0 +1,121 @@
+.send {
+  min-height: 100vh;
+  background: var(--color-background);
+}
+
+.send__content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Анимации */
+.send__balance-card {
+  animation: slideInDown 0.5s ease-out;
+}
+
+.send__form {
+  animation: fadeIn 0.6s ease-out 0.2s both;
+}
+
+.send__field {
+  animation: slideInUp 0.4s ease-out both;
+}
+
+.send__field:nth-of-type(1) {
+  animation-delay: 0.3s;
+}
+
+.send__field:nth-of-type(2) {
+  animation-delay: 0.4s;
+}
+
+.send__field:nth-of-type(3) {
+  animation-delay: 0.5s;
+}
+
+.send__balance-card {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  border: none;
+  color: var(--color-text);
+  text-align: center;
+}
+
+.send__balance-label {
+  font-size: 14px;
+  opacity: 0.9;
+  margin-bottom: 8px;
+}
+
+.send__balance-amount {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.send__form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.send__field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.send__label {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  font-weight: 500;
+}
+
+.send__input {
+  width: 100%;
+  padding: 16px;
+  background: var(--color-surface);
+  border: 2px solid var(--color-border);
+  border-radius: 12px;
+  color: var(--color-text);
+  font-size: 16px;
+  transition: border-color 0.2s;
+}
+
+.send__input:focus {
+  border-color: var(--color-primary);
+}
+
+.send__input::placeholder {
+  color: var(--color-text-secondary);
+}
+
+.send__input-wrapper {
+  display: flex;
+  align-items: center;
+  background: var(--color-surface);
+  border: 2px solid var(--color-border);
+  border-radius: 12px;
+  padding: 0 16px;
+  gap: 12px;
+}
+
+.send__input-wrapper .send__input {
+  border: none;
+  padding: 16px 0;
+}
+
+.send__currency {
+  font-size: 16px;
+  color: var(--color-text-secondary);
+  font-weight: 600;
+}
+
+.send__error {
+  color: var(--color-error);
+  font-size: 14px;
+  padding: 12px;
+  background: rgba(239, 68, 68, 0.1);
+  border-radius: 8px;
+}
+

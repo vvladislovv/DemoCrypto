@@ -1,0 +1,77 @@
+/* Дополнительные оптимизации для мобильных устройств */
+
+/* Улучшение производительности на мобилках */
+@media (max-width: 768px) {
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+  
+  /* Оптимизация анимаций */
+  @media (prefers-reduced-motion: no-preference) {
+    * {
+      will-change: transform;
+    }
+  }
+  
+  /* Отключение анимаций для пользователей с предпочтением уменьшенного движения */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Улучшение для больших экранов */
+@media (min-width: 769px) {
+  .home__content,
+  .deposit__content,
+  .withdraw__content,
+  .send__content {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+}
+
+/* Портретная ориентация */
+@media (orientation: portrait) {
+  .home__actions {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+/* Ландшафтная ориентация */
+@media (orientation: landscape) and (max-height: 500px) {
+  .home__balance-card {
+    padding: 16px;
+  }
+  
+  .home__balance-amount {
+    font-size: 28px;
+  }
+}
+
+/* Поддержка темной темы системы */
+@media (prefers-color-scheme: light) {
+  /* Можно добавить светлую тему в будущем */
+}
+
+/* Улучшение доступности */
+@media (prefers-contrast: high) {
+  :root {
+    --glass-bg: rgba(42, 37, 64, 0.9);
+    --glass-border: rgba(255, 255, 255, 0.3);
+  }
+}
+
+/* Оптимизация для устройств с низкой производительностью */
+@media (prefers-reduced-motion: reduce) {
+  .home__balance-card::after {
+    animation: none;
+  }
+}
+
+

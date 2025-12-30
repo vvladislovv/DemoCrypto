@@ -1,0 +1,259 @@
+.deposit {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1E1B2E 0%, #2A1B3D 50%, #1E1B2E 100%);
+  background-attachment: fixed;
+}
+
+.deposit__content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Анимации */
+.deposit__info-card {
+  animation: slideInDown 0.5s ease-out;
+}
+
+.deposit__select-card {
+  animation: fadeIn 0.5s ease-out both;
+}
+
+.deposit__select-card:nth-of-type(1) {
+  animation-delay: 0.1s;
+}
+
+.deposit__select-card:nth-of-type(2) {
+  animation-delay: 0.2s;
+}
+
+.deposit__address-card {
+  animation: scaleIn 0.5s ease-out 0.3s both;
+}
+
+.deposit__crypto-btn,
+.deposit__network-btn {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.deposit__crypto-btn:hover,
+.deposit__network-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(107, 70, 193, 0.2);
+}
+
+.deposit__info-card {
+  background: linear-gradient(135deg, rgba(107, 70, 193, 0.8) 0%, rgba(147, 51, 234, 0.8) 100%);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(107, 70, 193, 0.37);
+  color: var(--color-text);
+  text-align: center;
+  padding: 24px;
+}
+
+.deposit__info-label {
+  font-size: 14px;
+  opacity: 0.9;
+  margin-bottom: 8px;
+}
+
+.deposit__info-amount {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.deposit__info-value {
+  font-size: 16px;
+  opacity: 0.8;
+}
+
+.deposit__select-card {
+  padding: 20px;
+}
+
+.deposit__label {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  font-weight: 600;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.deposit__crypto-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.deposit__crypto-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 2px solid var(--glass-border);
+  border-radius: 16px;
+  color: var(--color-text);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  text-align: left;
+  width: 100%;
+}
+
+.deposit__crypto-btn--active {
+  border-color: var(--color-primary);
+  background: rgba(107, 70, 193, 0.2);
+  box-shadow: 0 4px 16px 0 rgba(107, 70, 193, 0.2);
+}
+
+.deposit__crypto-btn:active {
+  transform: scale(0.98);
+}
+
+.deposit__crypto-icon {
+  font-size: 32px;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.deposit__crypto-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.deposit__crypto-symbol {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.deposit__crypto-name {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+}
+
+.deposit__network-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.deposit__network-btn {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 2px solid var(--glass-border);
+  border-radius: 16px;
+  color: var(--color-text);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  text-align: left;
+  width: 100%;
+}
+
+.deposit__network-btn--active {
+  border-color: var(--color-primary);
+  background: rgba(107, 70, 193, 0.2);
+}
+
+.deposit__network-btn:active {
+  transform: scale(0.98);
+}
+
+.deposit__network-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.deposit__network-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.deposit__network-fee {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+}
+
+.deposit__address-card {
+  padding: 20px;
+  text-align: center;
+}
+
+.deposit__address-label {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 20px;
+}
+
+.deposit__qr-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+  padding: 20px;
+  background: var(--color-background);
+  border-radius: 20px;
+}
+
+.deposit__address-value {
+  font-family: monospace;
+  font-size: 16px;
+  color: var(--color-primary);
+  padding: 12px;
+  background: var(--glass-bg);
+  border-radius: 12px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  word-break: break-all;
+}
+
+.deposit__address-value:active {
+  background: rgba(107, 70, 193, 0.2);
+  transform: scale(0.98);
+}
+
+.deposit__address-full {
+  font-family: monospace;
+  font-size: 11px;
+  color: var(--color-text-secondary);
+  padding: 8px;
+  background: var(--color-background);
+  border-radius: 8px;
+  margin-bottom: 16px;
+  word-break: break-all;
+  opacity: 0.7;
+}
+
+.deposit__copy-btn {
+  margin-bottom: 16px;
+}
+
+.deposit__warning {
+  font-size: 12px;
+  color: var(--color-warning);
+  padding: 12px;
+  background: rgba(245, 158, 11, 0.1);
+  border-radius: 8px;
+  line-height: 1.5;
+  text-align: left;
+}
